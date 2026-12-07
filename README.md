@@ -15,7 +15,7 @@ streamlit run app.py                      # dashboard on the bundled SYNTHETIC s
 python run_demo.py                        # synthetic experiment + figure (~3-4 min)
 ```
 
-## Run on REAL data (what your paper needs)
+## Run on REAL data
 1. Fill `survey/volunteers_template.csv` (consenting people only) -> collect CBI/PSS scores -> `survey/survey_scores.csv`.
 2. Clone each volunteer's repos locally, then:
    `python -m codelens.cli extract path/to/repo1 path/to/repo2 --volunteers survey/volunteers.csv --scrub -o data/commits.csv`
@@ -24,7 +24,7 @@ python run_demo.py                        # synthetic experiment + figure (~3-4 
 4. `python -m codelens.cli score data/commits.csv --weights results/learned_weights.json -o results/scores.csv`
 5. `streamlit run app.py` -> upload `data/commits.csv`.
 
-## Honesty notes (put these in your paper's Limitations)
+## Honesty notes 
 * Synthetic results (`results/`) are a sanity check ONLY. Never present them as real-world evidence.
 * The score is a correlational well-being indicator, not a diagnosis. Commit behaviour is an indirect signal.
 * Hinglish handling is lexicon-based (romanised Hinglish). Devanagari script is not handled; a transformer is optional via `CODELENS_HF_MODEL`.

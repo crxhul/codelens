@@ -1,0 +1,12 @@
+# real participant data: NEVER publish
+repos/
+data/*
+!data/sample_commits.csv
+survey/volunteers.csv
+survey/survey_scores.csv
+PRIVATE_id_map.csv
+responses.csv
+results/real_data_table.csv
+results/learned_weights.json
+__pycache__/
+*.pyc

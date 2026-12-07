@@ -1,0 +1,11 @@
+,mean_spearman,std
+Full PCDS,0.728,0.078
+- night,0.687,0.052
+- session,0.703,0.068
+- streak,0.766,0.056
+- rework,0.746,0.071
+- low_effort,0.713,0.078
+- frustration,0.684,0.097
+- personal baseline,0.584,0.088
+- Isolation Forest,0.719,0.078
+- EWMA smoothing,0.753,0.076

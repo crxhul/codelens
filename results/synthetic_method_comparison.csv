@@ -1,0 +1,6 @@
+,mean_spearman,std
+Night-ratio only,0.399,0.084
+Sentiment only,0.621,0.096
+IsolationForest only (raw),0.684,0.059
+"Fixed-weight PCDS, no personal baseline",0.584,0.088
+PCDS (full),0.728,0.078

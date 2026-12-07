@@ -1,0 +1,8 @@
+== Data-sparsity summary (survey date 2026-11-28) ==
+Volunteers with a questionnaire score:            17
+  with ANY matched commits:                       14
+  with >= 7 active days in total (baseline OK):   8
+  with >= 1 active day in the 14-day window:      3
+  with >= 3 active days in the 14-day window:     1  <- ELIGIBLE
+  with >= 3 active days in the last 28 days:      1
+Median total active days (those with commits):    8
